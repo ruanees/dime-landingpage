@@ -1,7 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // O Worker que serve o site no Cloudflare tem este nome (X-02).
-  "name": "dime-pages-dev",
+  "name": "dime-landingpage",
   "compatibility_date": "2025-09-01",
   // Gera public/ a partir de src/ antes de cada deploy
   "build": { "command": "node src/build.mjs" },

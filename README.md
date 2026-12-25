@@ -48,7 +48,7 @@ Componentes disponíveis no texto: `<div class="caixa">` (dica), `caixa caixa--a
 
 ## Deploy (Cloudflare Workers)
 
-- **Project name:** `dime-landingpage` (igual ao `name` do `wrangler.jsonc`)
+- **Project name:** `dime-pages-dev` (igual ao `name` do `wrangler.jsonc`)
 - **Build command:** (vazio)
 - **Deploy command:** `npx wrangler deploy`
 
